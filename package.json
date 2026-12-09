@@ -1,0 +1,31 @@
+{
+  "name": "bazi-rust",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Rust + React 八字排盘桌面端（Tauri v2），支持浏览器网页调试与本地缓存",
+  "scripts": {
+    "dev": "npm run wasm:ensure && vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "wasm": "bash scripts/build-wasm.sh",
+    "wasm:ensure": "node scripts/ensure-wasm.mjs",
+    "desktop": "tauri dev",
+    "desktop:build": "tauri build",
+    "tauri": "tauri",
+    "test:core": "cargo test -p bazi-core"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

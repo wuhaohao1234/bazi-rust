@@ -1,0 +1,13 @@
+[package]
+name = "bazi-core"
+version = "0.1.0"
+edition = "2021"
+description = "八字排盘核心：四柱、十神、藏干、神煞、大运流年（Rust + WASM 双端同源）"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+tyme4rs = "1.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
